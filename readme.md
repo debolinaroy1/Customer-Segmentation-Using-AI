@@ -140,6 +140,6 @@ Devmalya Bhattacharjee
 Debolina Roy
 Atreyee Biswas
 Bhumi Ghosh
-Agreya Vaibhabi
-Aswini Bhagat
+Agriya Vaibhavi
+Ashvini Bhagat
 Ankita Kumari
