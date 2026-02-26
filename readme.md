@@ -138,7 +138,7 @@ This AI-based customer segmentation system can be used in:
 
 Devmalya Bhattacharjee
 Debolina Roy
-Atreyee Biswas
+Attreyee Biswas
 Bhumi Ghosh
 Agriya Vaibhavi
 Ashvini Bhagat
